@@ -1,0 +1,1 @@
+The grammar definition is quite fluid at the moment as the language evolves.  You can find the latest version [here](https://github.com/aabs/fifthlang/blob/master/fifth.parser/grammar/Fifth.g4).
