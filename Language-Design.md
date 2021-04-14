@@ -1,1 +1,1 @@
-# Language Design
+- [[Design: Generics and IType]]
