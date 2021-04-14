@@ -1,5 +1,5 @@
 Welcome to the Fifth language wiki!
 
-- Language Design
+- [[Language Design]]
 - Semantics
 - Example Code
