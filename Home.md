@@ -1,6 +1,7 @@
 Welcome to the Fifth language wiki!
 
 - [[Language Design]]
+- [[The Type System]]
 - [[Semantics]]
 - [[Example Code]]
 
