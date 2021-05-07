@@ -1,0 +1,1 @@
+First take a look at [[Downloading and Installing Fifth]] for a guide on how to get a copy of Fifth to use on your machine.
