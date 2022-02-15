@@ -1,3 +1,5 @@
+TODO:  This uses an early version of the language syntax.  Update the examples
+
 # Example Code
 
 Fifth is based syntactically on C#.  It is meant to be easy to read if you come from that language heritage.
